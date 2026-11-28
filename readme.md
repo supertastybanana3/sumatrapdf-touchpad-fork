@@ -1,3 +1,5 @@
+> **This fork adds smooth Precision Touchpad scrolling (1:1 panning, inertia, pinch zoom). See [TOUCHPAD.md](TOUCHPAD.md).**
+
 [![Build](https://github.com/sumatrapdfreader/sumatrapdf/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/sumatrapdfreader/sumatrapdf/actions/workflows/build.yml)
 ## SumatraPDF Reader
 
